@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio Tycho Kerkhofs</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;600;700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+JP:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/style/style.css">
+
+    <!-- <link rel="shortcut icon" href="../imgs/favicon.ico"> -->
+
+    <script src="/js/jquery-3.7.1.min.js"></script>
+    <script type="text/javascript" src="/js/script.js"></script>
+</head>
+
+<body class="project-page" onload="documentReady(true)">
+    <!-- Navigation -->
+    <header class="dark-section" id="navigation-header"></header>
+
+    <!-- Main -->
+    <main data-project-id="vrTrainingStudents">
+        <!-- Project Thumbnail -->
+        <figure class="project-details-thumbnail">
+            <img id="project-thumbnail">
+        </figure>
+
+        <!-- Project details container -->
+        <section class="project-details-content">
+            <div class="project-details-content-inner">
+
+                <!-- Project header details -->
+                <header class="project-details-head">
+                    <h1 id="project-title"></h1>
+
+                    <div class="project-timeframe-info">
+                        <p>Timeframe:</p>
+                        <p id="project-timeframe"></p>
+                    </div>
+
+                    <!-- <table>
+                        <tr>
+                            <td>Timeframe:</td>
+                            <td id="project-timeframe">2025</td>
+                        </tr>
+                        <tr>
+                            <td>Credits:</td>
+                            <td class="project-credits"></td>
+                        </tr>
+                    </table> -->
+                    
+                    <h2>Project overview</h2>
+                    <p>
+                        For our final school project at Saxion, we worked on a Virtual Reality training application designed to help medical students practice procedures in a simulated operating room preparation environment (opdekruimte).
+                    </p>
+                    <p>
+                        The project focused on exploring hand tracking as an interaction method, allowing users to interact with virtual medical instruments and objects using their own hands instead of traditional VR controllers.
+                    </p>
+                    <p>
+                        My main responsibilities involved researching real-world procedures, designing hand-tracked interactions, creating hand poses in Unreal Engine, and preparing and facilitating user testing sessions.
+                    </p>
+
+                    <h2>The challenge</h2>
+                    <p>
+                        Medical students need to learn how to prepare instruments and materials before a medical procedure. 
+                        We wanted to translate parts of this process into an accessible and interactive VR experience.
+                    </p>
+                    <p>
+                        One of the main challenges was figuring out how to translate real-world interactions with medical instruments into intuitive hand-tracked gestures. The interactions needed to feel natural, be easy to understand, and work reliably within the technical limitations of VR hand tracking.
+                    </p>
+                    
+                    <div class="project-tags"></div>
+                </header>
+
+                <!-- Project body details -->
+                <section class="project-details-body">
+                    <header>
+
+                        <h2>My Contribution</h2>
+
+                    </header>
+
+                    <section class="project-information">
+
+                        <h3>Research & workflow design</h3>
+
+                        <p>
+                            I started by researching what happens in an opdekruimte and which tasks medical professionals perform when preparing instruments and materials.
+                        </p>
+                        <p>
+                            I translated these findings into a flowchart to map out the complete preparation process. This helped us understand the different steps and identify which interactions could be translated into a VR environment.
+                        </p>
+                        <p>
+                            Later, I worked on simplifying this flowchart into a more practical game flow, making the procedure easier to implement in Unreal Engine while keeping the essential steps intact.
+                        </p>
+
+                        <a target="_blank" href="https://lucid.app/lucidchart/814387f4-0516-4f0c-98fc-22f04131ac7a/edit?viewport_loc=-6093%2C177%2C18566%2C6428%2C0_0&invitationId=inv_1fafa2bd-96de-4ff5-bd6f-3e8d2aa68235">Lucidchart flowchart</a>
+                        
+                        <div class="project-gallery column-count-1">
+
+                            <figure>
+                                <img src="imgs/opdekruimte_taskflow.png" alt="Task flow of an Opdekruimte">
+                            </figure>
+                            
+                            <figure>
+                                <img src="imgs/game_flow.png" alt="Game flow flowchart">
+                            </figure>
+
+                        </div>
+
+                    </section>
+
+                    <section class="project-information">
+
+                        <h3>Hand-tracking & interaction design</h3>
+
+                        <p>
+                            A major part of my work involved researching how medical instruments are held and used in real life, and translating these movements into VR interactions.
+                        </p>
+                        <p>
+                            I contributed to a shared grip sheet, documenting the different instruments, their real-world grip positions and the hand-tracked gestures we wanted to use.
+                        </p>
+                        <p>
+                            Based on this research, I created four hand poses in Unreal Engine for the following instruments:
+                        </p>
+                        <ul>
+                            <li>Syringe</li>
+                            <li>Tweezers</li>
+                            <li>Scissors</li>
+                            <li>Elevator</li>
+                        </ul>
+                        <p>
+                            These hand poses were designed to make interactions with the virtual instruments feel as natural and recognisable as possible.
+                        </p>
+
+                        <div class="project-gallery">
+                            <figure>
+                                <img src="imgs/scissors_handpose.png" alt="Handpose for scissors">
+                            </figure>
+                            <figure>
+                                <img src="imgs/syringe_handpose.png" alt="Handpose for a syringe">
+                            </figure>
+                            <figure>
+                                <img src="imgs/tweezers_handpose.png" alt="Handpose for tweezers">
+                            </figure>
+                            <figure>
+                                <img src="imgs/elevator_handpose.png" alt="Handpose for an elevator">
+                            </figure>
+                        </div>
+
+                    </section>
+
+                    <section class="project-information">
+
+                        <h3>VR interface design</h3>
+
+                        <p>
+                            Besides designing the interactions, I also worked on the user interface within the VR environment.
+                        </p>
+                        <p>
+                            I designed and implemented a task board / procedure information screen in Unreal Engine. 
+                            The purpose was to give users clear objectives within the virtual environment, allowing them to understand what they needed to do and progress through the procedure independently.
+                        </p>
+                        <p>
+                            Rather than having someone outside the VR experience explain or instruct the user, the task board provides the necessary information and guidance directly within the environment. 
+                            This helps make the training experience more self-guided and immersive.
+                        </p>
+
+                        <div class="project-gallery column-count-1">
+
+                            <figure>
+                                <img src="imgs/task_screen.png" alt="Task screen">
+                            </figure>
+
+                        </div>
+
+                    </section>
+
+                    <section class="project-information">
+
+                        <h3>Prototyping & user testing</h3>
+
+                        <p>
+                            I was also involved in preparing and organising multiple playtesting sessions.
+                        </p>
+                        <p>
+                            My contributions included:
+                        </p>
+                        <ul>
+                            <li>Creating questionnaires for the first round of testing.</li>
+                            <li>Drafting the playtest protocols.</li>
+                            <li>Creating a simple Figma prototype to explain the tasks participants needed to perform.</li>
+                            <li>Setting up online sign-up pages and QR codes using Cal.com.</li>
+                            <li>Acting as both observer and facilitator during playtesting sessions.</li>
+                            <li>Preparing the sign-up environment for the final testing round.</li>
+                        </ul>
+                        <p>
+                            During the playtests, I observed how participants interacted with the virtual environment, identified usability issues and gathered feedback to help improve the application.
+                        </p>
+
+                    </section>
+
+                </section>
+
+            </div>
+        </section>
+
+        <p class="copyright">Copyright &copy; Tycho Kerkhofs. All rights reserved.</p>
+    </main>
+
+    <!-- Footer -->
+    <footer id="main-footer"></footer>
+    
+    <script src="/js/components.js"></script>
+</body>
+
+</html>

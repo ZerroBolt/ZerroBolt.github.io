@@ -228,6 +228,70 @@
                 "Autodesk Maya",
                 "Adobe Substance 3D Painter"
             ]
+        },
+
+        {
+            "id": "vrTrainingStudents",
+            "featured": true,
+            "isHidden": false,
+
+            "title": "VR Training for Healthcare Students",
+            "startDate": {
+                "year": "2026",
+                "month": "9"
+            },
+            "endDate": {
+                "year": "2027",
+                "month": "1"
+            },
+
+            "shortDescription": "For my final schoolproject me and my team worked on a VR training application for healthcare students.",
+
+            "tags": [
+                "UX Design",
+                "VR"
+            ],
+
+            "thumbnail": "projects/vrTrainingStudents/imgs/thumbnail.png",
+            "link": "projects/vrTrainingStudents/vrTrainingStudents.html",
+
+            "role": "UI/UX Designer",
+
+            "software": [
+                "Figma",
+                "Unreal Engine"
+            ],
+
+            "credit": [
+                {
+                    "name": "Tycho Kerkhofs",
+                    "role": "Designer"
+                },
+                {
+                    "name": "Arthur Stam",
+                    "role": "Designer"
+                },
+                {
+                    "name": "",
+                    "role": "Artist"
+                },
+                {
+                    "name": "Zuzana Stofova",
+                    "role": "Artist"
+                },
+                {
+                    "name": "",
+                    "role": "Artist"
+                },
+                {
+                    "name": "",
+                    "role": "Engineer"
+                },
+                {
+                    "name": "",
+                    "role": "Engineer"
+                }
+            ]
         }
 
     ]

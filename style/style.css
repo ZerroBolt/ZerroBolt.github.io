@@ -1066,6 +1066,19 @@ footer h6 {
   gap: 10px;
 }
 
+.project-details-body .project-information {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 1.5em;
+  padding-bottom: 2.5em;
+  border-bottom: 1px solid var(--color-text-grey);
+}
+
+.project-details-body .project-information:last-of-type{
+  border-bottom: unset;
+}
+
 .project-gallery {
   margin-top: 2.5em;
   width: 100%;
